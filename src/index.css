@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@layer utilities {
+    button:hover {
+        @apply cursor-pointer;
+    }
+    input:hover {
+        @apply cursor-pointer;
+    }
+    textarea:hover {
+        @apply cursor-pointer;
+    }
+}
